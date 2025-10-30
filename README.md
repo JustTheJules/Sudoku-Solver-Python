@@ -6,7 +6,7 @@ Ce projet est un **solveur de Sudoku** codé en Python dans le cadre de ton lyc�
 ---
 
 ## 🔍 Fonctionnalités  
-- Lecture d’une grille de Sudoku (via fichier ou saisie).  
+- Lecture d’une grille de Sudoku (via saisie).  
 - Résolution automatique de la grille en appliquant des algorithmes de base (backtracking, élimination…).  
 - Affichage de la grille initiale et de la grille résolue.  
 - Gestion des cas impossibles ou ambigus (grille sans solution ou multiples solutions possibles).  
