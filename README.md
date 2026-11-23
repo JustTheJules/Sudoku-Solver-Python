@@ -1,21 +1,29 @@
 # Sudoku-Solver-Python
 
-## 🎯 Description  
-Ce projet est un **solveur de Sudoku** codé en Python dans le cadre de ton lycée. Il permet de résoudre automatiquement des grilles de Sudoku, appliquer des techniques d’algorithme, et montrer ta maîtrise de la logique et de Python.
+Début d'un solveur de Sudoku en Python, commencé au lycée.
 
----
+## État du projet
 
-## 🔍 Fonctionnalités  
-- Lecture d’une grille de Sudoku (via saisie).  
-- Résolution automatique de la grille en appliquant des algorithmes de base (backtracking, élimination…).  
-- Affichage de la grille initiale et de la grille résolue.  
-- Gestion des cas impossibles ou ambigus (grille sans solution ou multiples solutions possibles).  
-- (Optionnel) Affichage en console d’un suivi de progression.
+Le projet en est à ses premières étapes :
 
----
+- une grille d'exemple de 9 × 9 est définie dans `sudoku.py` (les cases vides valent `0`) ;
+- la fonction `ligne(S, i)` renvoie les chiffres déjà placés sur la ligne `i`.
 
-## 🛠 Installation et utilisation  
-1. Clone le dépôt :  
-   ```bash
-   git clone https://github.com/JustTheJules/Sudoku-Solver-Python.git
-   cd Sudoku-Solver-Python
+La résolution automatique n'est pas encore écrite. La suite prévue :
+
+1. les fonctions équivalentes pour les colonnes et les carrés de 3 × 3 ;
+2. la liste des chiffres possibles pour une case ;
+3. la résolution par retour sur trace (backtracking) et l'affichage de la grille résolue.
+
+## Lancer
+
+```bash
+git clone https://github.com/NardenLaSouris/Sudoku-Solver-Python.git
+cd Sudoku-Solver-Python
+python3 -i sudoku.py
+```
+
+```python
+>>> ligne(S, 0)
+[1, 7, 8]
+```
